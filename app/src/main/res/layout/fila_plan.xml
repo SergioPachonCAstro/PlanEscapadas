@@ -1,0 +1,6 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#FFFFFF" android:layout_marginBottom="8dp" android:padding="12dp">
+    <TextView android:id="@+id/tvTituloFila" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="17sp" android:textStyle="bold" />
+    <TextView android:id="@+id/tvCiudadFila" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="14sp" />
+    <TextView android:id="@+id/tvFavorito" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Favorito" android:textColor="#185D62" />
+    <ImageView android:id="@+id/ivFoto" android:layout_width="match_parent" android:layout_height="100dp" android:scaleType="centerCrop" android:contentDescription="Foto del plan" android:visibility="gone" />
+</LinearLayout>

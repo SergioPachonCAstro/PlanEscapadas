@@ -1,0 +1,15 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp" >
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Mis escapadas" android:textSize="24sp" android:textStyle="bold" android:textColor="#185D62" android:paddingBottom="8dp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cuenta de prueba: demo"  />
+    <EditText android:id="@+id/etTitulo" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Título del plan" android:inputType="text" android:singleLine="true" />
+    <EditText android:id="@+id/etCiudad" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Ciudad" android:inputType="text" android:singleLine="true" />
+    <CheckBox android:id="@+id/cbFavorito" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Marcar como favorito"  />
+    <Button android:id="@+id/btnGuardar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Guardar plan" android:textAllCaps="false" />
+    <Button android:id="@+id/btnCatalogo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Abrir catálogo" android:textAllCaps="false" />
+    <EditText android:id="@+id/etBuscar" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Buscar en mis planes" android:inputType="text" android:singleLine="true" />
+    <Button android:id="@+id/btnBorrar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Borrar mis planes" android:textAllCaps="false" />
+    <ProgressBar android:id="@+id/progreso" android:layout_width="match_parent" android:layout_height="wrap_content" style="?android:attr/progressBarStyleHorizontal" android:indeterminate="true" android:visibility="gone" />
+    <TextView android:id="@+id/tvError" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#9C2828" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvPlanes" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+
+</LinearLayout>

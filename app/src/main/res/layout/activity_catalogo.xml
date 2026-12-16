@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp" >
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Catálogo de escapadas" android:textSize="24sp" android:textStyle="bold" android:textColor="#185D62" android:paddingBottom="8dp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Datos de demostración. Escribe error para simular un fallo."  />
+    <EditText android:id="@+id/etConsulta" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Busca por título o ciudad" android:inputType="text" android:singleLine="true" />
+    <Button android:id="@+id/btnBuscarCatalogo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Buscar" android:textAllCaps="false" />
+    <ProgressBar android:id="@+id/progresoCatalogo" android:layout_width="match_parent" android:layout_height="wrap_content" style="?android:attr/progressBarStyleHorizontal" android:indeterminate="true" android:visibility="gone" />
+    <TextView android:id="@+id/tvErrorCatalogo" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#9C2828" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvCatalogo" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+    <Button android:id="@+id/btnVolver" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Volver" android:textAllCaps="false" />
+
+</LinearLayout>
